@@ -1,0 +1,363 @@
+header .logo {
+  height: 35px; /* logonun sayfaya oranlı boyutu*/
+  padding: 0 25px; /*kenardan uzaklaşması için iç boşluk bıraktım*/
+}
+
+#wrapper {
+  /* body içindeki tüm objeler için ayarlama */
+  max-width: 800px; /* body en fazla 800px genişlikte olacak */
+  margin: 0 auto; /* body içindeki dış boşluk yukarı-aşağıdan 0 sağ ve soldan sayfaya otomatik oturacak */
+  display: flex; /* body içindeki  elemanları esnek kullanmak için */
+  flex-direction: column; /* body içindeki  elemanları yukarıdan aşağı sıraladım */
+  row-gap: 1rem; /* body içindeki elemanların yanyana boşlukları 16px kadar açması için  */
+}
+
+header {
+  padding: 1rem 0;
+  background-color: rgba(35, 35, 35, 0.492);
+}
+
+body {
+  background-color: rgb(42, 42, 42); /* body arkaplan */
+  color: white;
+  font-family: 'Poppins', sans-serif; /* font*/
+  font-weight: 200;
+  font-style: normal;
+}
+
+header .search {
+  gap: 1rem; /* içindeki elemanları 16px uzaklaştırma */
+}
+
+header .search {
+  cursor: pointer;
+  padding: 0 20px;
+}
+
+header nav {
+  gap: 1rem; /* içindeki elemanları 16px uzaklaştırma */
+}
+
+a {
+  /* tüm bağlantıların renk ve biçimini düzenleme*/
+  color: white;
+  text-decoration: none;
+}
+
+header nav a {
+  transition: 0.6s; /*hover efekti için geçiş*/
+}
+
+header nav a:hover {
+  color: red;
+  font-size: 14px;
+}
+
+.my-flex {
+  /*classlarda aynı özellikleri alması için kullanılan class*/
+  display: flex;
+  justify-content: space-between; /* objeler arasında ortak boşluklar*/
+  align-items: center;
+}
+
+.my-flex2 {
+  /*classlarda aynı özellikleri alması için kullanılan class*/
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-content {
+  /* main class ı için*/
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  border: 1px solid rgb(160, 160, 160);
+  background-image: url('./filmgorsel/gizemfilm.jpg'); /* arkaplan film afişi*/
+  background-size: cover; /* arkaplan film afişinin tüm alanı kaplaması için*/
+}
+
+.hero-content a {
+  font-size: 0.8rem; /* boyutla beraber değişen font büyüklüğü*/
+  background-color: red;
+  color: white;
+  padding: 5px 8px; /* iç boşluklar*/
+  border-radius: 0.5rem; /* kenar yumuşatma*/
+  transition: 0.4s; /* hover için geçiş süresi*/
+  width: 13%;
+  border: 1px solid rgba(0, 0, 0, 0); /*hover efektiyle boyut değişmemesi için silik border*/
+}
+
+.hero-content a:hover {
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+  border: 1.5px solid white;
+}
+
+main {
+  padding: 3rem 2rem;
+}
+
+.movies1 .item { /* movies1 classında tüm item childları için alan ve biçim ayarı*/
+  width: 31.5%;
+  background-color: rgb(0, 0, 0);
+  border: 1px solid white;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.movies1 .item:hover { /* movies1 classında tüm item classlı childları için hover efekti*/
+  transform: scale(1.1);
+}
+
+.movies1 .item:hover h3 { /*  movies1 classında hover efekti sırasında h3 başlığı da hover efekti alacak*/
+  transform: scale(1.05);
+  transition: 0.4s;
+  opacity: 0.9;
+}
+
+.movies1 .item:hover .item-detail { /*  movies1 classında hover efekti sırasında item-detail classı da hover efekti alacak*/
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.movies1 .item:hover h6 {  /*  movies1 classında hover efekti sırasında h6 başlığı da hover efekti alacak*/
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.movies1 img { /*  movies1 e eklenmiş "W" logosu boyutu*/
+  width: 1rem;
+  margin-left: 90%;
+}
+
+.movies2 .item { /* movies2 classında tüm item childları için alan ve biçim ayarı*/
+  width: 31.5%;
+  background-color: rgb(10, 10, 10);
+  border: 1px solid white;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.movies2 .item:hover { /* movies2 classında tüm item classlı childları için hover efekti*/
+  transform: scale(1.1);
+}
+
+.movies2 .item:hover h3 { /*  movies2 classında hover efekti sırasında h3 başlığı da hover efekti alacak*/
+  transform: scale(1.05);
+  transition: 0.4s;
+  opacity: 0.9;
+}
+
+.movies2 .item:hover .item-detail { /*  movies1 classında hover efekti sırasında item-detail classı da hover efekti alacak*/
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.movies2 .item:hover h6 {  /*  movies2 classında hover efekti sırasında h6 başlığı da hover efekti alacak*/
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.movies2 img {  /*  movies2 classına eklenmiş "W" logosu boyutu*/
+  width: 1rem;
+  margin-left: 90%;
+}
+
+.movie-view { /*movies1 ve movies2 classları içinde eklenmiş background imageların biçim ve boyutunu tek classta ayarlamak için oluşturulmuştur*/
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgb(0, 0, 0);
+}
+
+.movies1 .item:nth-child(1) {
+  background-image: url('./filmgorsel/aksiyonfilm.jpg');
+}
+
+.movies1 .item:nth-child(2) {
+  background-image: url('./filmgorsel/bilimkurgufilm.jpg');
+}
+
+.movies1 .item:nth-child(3) {
+  background-image: url('./filmgorsel/dramfilm.jpg');
+}
+
+.movies2 .item:nth-child(1) {
+  background-image: url('./filmgorsel/fantastikfilm.jpg');
+}
+
+.movies2 .item:nth-child(2) {
+  background-image: url('./filmgorsel/komedifilm.jpg');
+}
+
+.movies2 .item:nth-child(3) {
+  background-image: url('./filmgorsel/korkufilm.jpg');
+}
+
+.item-content { /* tüm item-content class ı içindeki objelerin şekil ve biçimini ayarlamak için */
+  display: flex; 
+  flex-direction: column; /* yukarıdan aşağı sıralı*/
+  padding: 1rem 1rem; /*iç boşlukları 4 yandan 1 er rem*/
+}
+
+.item h3 {
+  margin-bottom: 0.5rem;
+}
+
+.item-detail { /* spanları tutan class*/
+  font-size: 0.8rem;
+}
+
+.item-detail .age { 
+  border: 1px solid white;
+  border-radius: 0.3rem;
+  padding: 0 0.2rem;
+}
+
+.item-content a { /* play now anchor u için şekil ve biçim ayarı*/
+  font-size: 0.8rem;
+  background-color: red;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 0.5rem;
+  transition: 0.4s;
+  width: 5rem;
+  margin-top: 0.3rem;
+  border: 1px solid red;
+}
+
+.item-content a:hover { /* play now anchor u için hover şekil ve biçim ayarı*/
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 255, 255);
+}
+
+.movie-header h2 {
+  font-size: 1rem;
+}
+
+.movie-header a { /* movie-header anchor u için şekil ve biçim ayarı*/
+  font-size: 0.7rem;
+  transition: 0.3s;
+}
+
+.movie-header a:hover { /* movie-header anchor u için hover şekil ve biçim ayarı*/
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+}
+
+footer { /*footer alanı için şekil ve biçim ayarı*/
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: #ccc;
+  flex-wrap: nowrap; 
+}
+
+footer .fot1 {
+  font-size: 0.8rem;
+  width: 70%;
+}
+
+.apps-logo img {
+  height: 2rem;
+  transition: 0.4s;
+}
+
+footer h4 {
+  margin-top: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.fot1nav a {
+  transition: 0.4s;
+  color: rgb(192, 192, 192);
+}
+
+.fot1nav a:hover {
+  color: rgb(255, 0, 0);
+}
+
+.apps-logo img:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 650px) { /*650px altında çalışacak özellikler*/
+  header .search {
+    order: 2;
+    margin: 0 auto;
+  }
+
+  header .logo {
+    display: flex;
+    padding: 0 36%;
+  }
+
+  header nav {
+    order: 3;
+    margin: 0 auto;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  #wrapper {
+    padding: 0 1rem;
+  }
+
+  .hero-content {
+    font-size: 0.8rem;
+  }
+
+  .hero-content a {
+    height: 1rem;
+    width: 5rem;
+    font-size: 0.8rem;
+  }
+
+  .movies1 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+
+  .movies1 img {
+    width: 1rem;
+    margin-left: 95%;
+  }
+
+  .movies1 .item {
+    width: 95%;
+  }
+
+  .movies2 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+  }
+
+  .movies2 img {
+    width: 1rem;
+    margin-left: 95%;
+  }
+
+  .movies2 .item {
+    width: 95%;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+  footer .apps-logo {
+    gap: 0.5rem;
+  }
+
+  .item-content a {
+    width: 5rem;
+  }
+}
